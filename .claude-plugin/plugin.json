@@ -1,6 +1,6 @@
 {
     "name": "memex-grok",
-    "version": "2026.12.250439",
+    "version": "2026.12.250443",
     "description": "Connect Grok (Grok Build and Grok Bot) to the hosted Memex MCP with native OAuth for saved-knowledge search, URL indexing and retrieval.",
     "author": {
         "name": "Memex",
